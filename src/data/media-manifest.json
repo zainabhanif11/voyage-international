@@ -1,0 +1,227 @@
+{
+  "hero-poster": {
+    "w": 1280,
+    "h": 720,
+    "widths": [640, 1280]
+  },
+  "container-port-sunset": {
+    "w": 1920,
+    "h": 1266,
+    "widths": [640, 1280, 1920]
+  },
+  "aircraft": {
+    "w": 1920,
+    "h": 1440,
+    "widths": [640, 1280, 1920]
+  },
+  "ship-docked": {
+    "w": 1920,
+    "h": 1280,
+    "widths": [640, 1280, 1920]
+  },
+  "ship-aerial": {
+    "w": 1920,
+    "h": 1078,
+    "widths": [640, 1280, 1920]
+  },
+  "port-night": {
+    "w": 1920,
+    "h": 1293,
+    "widths": [640, 1280, 1920]
+  },
+  "port-cranes": {
+    "w": 1920,
+    "h": 940,
+    "widths": [640, 1280, 1920]
+  },
+  "pier": {
+    "w": 1920,
+    "h": 987,
+    "widths": [640, 1280, 1920]
+  },
+  "audience": {
+    "w": 1920,
+    "h": 1280,
+    "widths": [640, 1280, 1920]
+  },
+  "consultant": {
+    "w": 1920,
+    "h": 1003,
+    "widths": [640, 1280, 1920]
+  },
+  "cargo-ship": {
+    "w": 1920,
+    "h": 1280,
+    "widths": [640, 1280, 1920]
+  },
+  "office-team": {
+    "w": 780,
+    "h": 648,
+    "widths": [640, 780]
+  },
+  "video-poster": {
+    "w": 1200,
+    "h": 681,
+    "widths": [640, 1200]
+  },
+  "news-edge": {
+    "w": 1000,
+    "h": 667,
+    "widths": [640, 1000]
+  },
+  "news-samsung": {
+    "w": 1000,
+    "h": 667,
+    "widths": [640, 1000]
+  },
+  "logo-dubai-chamber": {
+    "w": 899,
+    "h": 426,
+    "widths": [640, 899]
+  },
+  "logo-kcci": {
+    "w": 890,
+    "h": 400,
+    "widths": [640, 890]
+  },
+  "courier-poster": {
+    "w": 1280,
+    "h": 720,
+    "widths": [640, 1280]
+  },
+  "crew-truck": {
+    "w": 1280,
+    "h": 1280,
+    "widths": [640, 1280]
+  },
+  "office-meeting-room": {
+    "w": 1280,
+    "h": 1280,
+    "widths": [640, 1280]
+  },
+  "office-floor": {
+    "w": 1280,
+    "h": 1280,
+    "widths": [640, 1280]
+  },
+  "office-desk": {
+    "w": 1280,
+    "h": 1217,
+    "widths": [640, 1280]
+  },
+  "truck-fleet": {
+    "w": 1280,
+    "h": 578,
+    "widths": [640, 1280]
+  },
+  "award": {
+    "w": 850,
+    "h": 1600,
+    "widths": [640, 850]
+  },
+  "branded-mug": {
+    "w": 1280,
+    "h": 1280,
+    "widths": [640, 1280]
+  },
+  "crew-crating": {
+    "w": 1280,
+    "h": 1280,
+    "widths": [640, 1280]
+  },
+  "office-entrance": {
+    "w": 1280,
+    "h": 1280,
+    "widths": [640, 1280]
+  },
+  "crew-crate": {
+    "w": 1280,
+    "h": 1280,
+    "widths": [640, 1280]
+  },
+  "crew-yard-pair": {
+    "w": 1280,
+    "h": 1280,
+    "widths": [640, 1280]
+  },
+  "crew-yard": {
+    "w": 1280,
+    "h": 1280,
+    "widths": [640, 1280]
+  },
+  "crew-forklift": {
+    "w": 1280,
+    "h": 1280,
+    "widths": [640, 1280]
+  },
+  "conference-delegates": {
+    "w": 1024,
+    "h": 683,
+    "widths": [640, 1024]
+  },
+  "conference-meeting": {
+    "w": 1024,
+    "h": 768,
+    "widths": [640, 1024]
+  },
+  "wca-listing": {
+    "w": 1024,
+    "h": 768,
+    "widths": [640, 1024]
+  },
+  "exhibition-banner": {
+    "w": 576,
+    "h": 1024,
+    "widths": [576]
+  },
+  "exhibition-hall": {
+    "w": 1024,
+    "h": 576,
+    "widths": [640, 1024]
+  },
+  "project-cargo-banner": {
+    "w": 960,
+    "h": 720,
+    "widths": [640, 960]
+  },
+  "project-cargo-convoy": {
+    "w": 960,
+    "h": 720,
+    "widths": [640, 960]
+  },
+  "brochures": {
+    "w": 720,
+    "h": 960,
+    "widths": [640, 720]
+  },
+  "branded-caps": {
+    "w": 720,
+    "h": 960,
+    "widths": [640, 720]
+  },
+  "warehouse-cage": {
+    "w": 768,
+    "h": 1024,
+    "widths": [640, 768]
+  },
+  "warehouse-team": {
+    "w": 768,
+    "h": 1024,
+    "widths": [640, 768]
+  },
+  "container-loading": {
+    "w": 768,
+    "h": 1024,
+    "widths": [640, 768]
+  },
+  "warehouse-picking": {
+    "w": 768,
+    "h": 1024,
+    "widths": [640, 768]
+  },
+  "crated-equipment": {
+    "w": 768,
+    "h": 1024,
+    "widths": [640, 768]
+  }
+}
